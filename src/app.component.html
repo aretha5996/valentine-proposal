@@ -1,0 +1,42 @@
+<div class="container">
+  @if (!isAccepted) {
+    <div class="card" #card>
+      <img [src]="photoData" alt="Our Photo" class="couple-photo">
+      <h1>Will you be my Valentine? ❤️</h1>
+      <p class="guilt-text">{{ currentMessage }}</p>
+
+      <div class="buttons">
+        <button (click)="accept()" class="yes-btn" [style.transform]="'scale(' + yesScale + ')'">Yes</button>
+        <button 
+  (mouseenter)="handleNoHover()" 
+  class="no-btn" 
+  [style.position]="isNoMoved ? 'fixed' : 'static'" 
+  [style.left.px]="noPos.x" 
+  [style.top.px]="noPos.y">
+  No
+</button>
+      </div>
+      <div>
+        <p class="guilt-text">Hint: Try clicking on No.... if you can haha!!</p>
+      </div>
+    </div>
+  } @else {
+    <div class="card celebration">
+      <h1>Yay! Best decision ever! 🥰</h1>
+      
+      @if (!finalChoice) {
+        <p>Where should we celebrate our day?</p>
+        <div class="options">
+          <button (click)="selectOption('Home')" class="option-btn">🏡 Cozy Night at Home</button>
+          <button (click)="selectOption('Fine Dining')" class="option-btn">🥂 Romantic Fine Dining</button>
+        </div>
+      } @else {
+        <div class="final-confirmation">
+          <h2>{{temp}}</h2>
+          
+          <h3>I love you Baby! ❤️</h3>
+        </div>
+      }
+    </div>
+  }
+</div>

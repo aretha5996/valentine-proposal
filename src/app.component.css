@@ -1,0 +1,118 @@
+/* Main background for the whole screen */
+:host {
+  display: block;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(135deg, #ffeef8 0%, #ffd1dc 100%);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* Keeps the "No" button from causing scrollbars */
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* The White Glass Card */
+.card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 30px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(255, 105, 180, 0.2);
+  border: 2px solid #ffffff;
+  max-width: 400px;
+  width: 90%;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+img {
+  width: 180px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #ff4d94;
+  font-size: 26px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+/* The "Are you sure?" text style */
+.guilt-text {
+  color: #ff85a2;
+  font-size: 15px;
+  font-style: italic;
+  height: 24px;
+  margin-bottom: 25px;
+}
+
+.buttons {
+  position: relative;
+  height: 120px; /* Space for the "No" button to move around */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+button {
+  padding: 15px 30px;
+  border-radius: 50px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  font-size: 16px;
+}
+
+.yes-btn {
+  background-color: #ff4d94;
+  color: white;
+  box-shadow: 0 4px 15px rgba(255, 77, 148, 0.4);
+  z-index: 10;
+}
+
+.no-btn {
+  background-color: #ffccd5;
+  color: #ff4d94;
+  z-index: 5;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Page 2: Option Selection Styles */
+.options {
+  display: flex;
+  flex-direction: column;
+}
+
+.option-btn{
+  margin-bottom: 20px;
+}
+
+.couple-photo {
+  width: 200px;           /* Must be the same as height */
+  height: 200px;          /* Must be the same as width */
+  object-fit: cover;      /* Prevents your faces from looking squished */
+  border-radius: 50%;     /* Makes it a perfect circle */
+  border: 5px solid #ff4d94; /* The solid pink border */
+  
+  /* This adds a soft pink glow around the circle */
+  box-shadow: 0 0 20px rgba(255, 77, 148, 0.6);
+  
+  margin-bottom: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  z-index: 1;
+}
