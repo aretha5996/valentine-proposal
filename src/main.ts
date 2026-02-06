@@ -26,7 +26,6 @@ export class App {
     "Are you sure? 🥺",
     "Don't break my heart...",
     "But I love you! 😭",
-    "Think of the puppies! 🐶",
     "You're misclicking, right?",
     "Pretty please? ✨"
   ];
